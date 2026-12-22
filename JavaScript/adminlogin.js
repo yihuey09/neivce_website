@@ -1,7 +1,8 @@
 // ---- Demo admin accounts (front-end only, replace with real auth/API in production) ----
 const ACCOUNTS = [
-  { username: 'admin',  password: '2630132', name: 'Admin',       role: 'Administrator' },
-  { username: 'yuki',  password: '1234567890', name: 'Admin',       role: 'Administrator' },
+  { username: 'admin',  password: 'admin123', name: 'Admin',       role: 'Administrator' },
+  { username: 'Tony',  password: '2630132', name: 'Tony',       role: 'Administrator' }
+  { username: 'yuki',  password: '1234567890', name: 'yuki',       role: 'Administrator' },
   { username: 'adrian',  password: '7351902', name: 'Adrian Tan', role: 'Junior Web Developer' }
 ];
 
