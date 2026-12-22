@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEIVCE Trading PLT | Digital Commerce, Software &amp; IT Training</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <!-- Dynamic Homepage Announcement Bar -->
+  <div class="announcement-bar" id="announcementBar">
+    <span class="badge" id="annBadge">ANNOUNCEMENT</span>
+    <span data-bind="announcement">Welcome to NEIVCE Trading PLT — Now enrolling for Q4 Corporate IT &amp; Cybersecurity Training!</span>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">NEIVCE <span>Trading PLT</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="admin_login.html" class="btn-admin-link">Admin Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Home Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <p class="hero-tag">Innovative Technology &amp; Commerce Partner in Selangor</p>
+      <h1 data-bind="heroTitle">NEIVCE Trading PLT</h1>
+      <p class="hero-subtitle" data-bind="heroSub">
+        Empowering businesses and individuals through reliable e-commerce platforms, custom software engineering, and industry-driven computer training.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">Explore Our Services</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+
+      <!-- Main Business Highlights -->
+      <div class="highlights-grid" id="highlightsGrid">
+        <div class="highlight-card">
+          <h3>01. E-Commerce</h3>
+          <p>End-to-end online retail solutions, digital storefronts, and scalable supply chain integration.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>02. Programming</h3>
+          <p>Tailored web applications, enterprise automation tools, and full-stack software development.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>03. IT Training</h3>
+          <p>Practical hands-on workshops in software development, networking, and digital workplace skills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>About Us</h2>
+        <p>Who we are and what drives our commitment to digital excellence</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>Company Background &amp; Nature</h3>
+          <p data-bind="aboutIntro">
+            Founded in Kajang, Selangor, NEIVCE Trading PLT is a dynamic technology and trading enterprise bridging the gap between modern digital commerce, custom software development, and practical IT education. We help SMEs and aspiring professionals thrive in Malaysia's growing digital economy.
+          </p>
+        </div>
+
+        <div class="mvv-cards">
+          <div class="mvv-card">
+            <h4>Our Mission</h4>
+            <p data-bind="mission">To deliver accessible, high-impact digital solutions and technical training that accelerate business growth and workforce readiness.</p>
+          </div>
+          <div class="mvv-card">
+            <h4>Our Vision</h4>
+            <p data-bind="vision">To become a trusted regional catalyst for digital transformation, software innovation, and lifelong tech learning.</p>
+          </div>
+          <div class="mvv-card">
+            <h4>Core Values</h4>
+            <p data-bind="values">Integrity, Practical Innovation, Client-Centric Execution, and Continuous Knowledge Sharing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Core Services</h2>
+        <p>Comprehensive digital solutions tailored to your business and learning goals</p>
+      </div>
+
+      <div class="services-grid" id="servicesGrid">
+        <div class="service-card">
+          <div class="service-icon">&#128722;</div>
+          <h3>E-Commerce Solutions</h3>
+          <p>We operate multi-channel online retail platforms and assist local businesses in launching, managing, and scaling their e-commerce operations with secure payment gateways and inventory workflows.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">&#128187;</div>
+          <h3>Computer Programming Services</h3>
+          <p>Our engineering team designs and develops custom websites, internal management portals, API integrations, and database systems tailored to solve real operational bottlenecks.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">&#127891;</div>
+          <h3>Computer Training</h3>
+          <p>We conduct structured, hands-on technical courses covering web development, programming fundamentals, cybersecurity awareness, and productivity software for students and corporate teams.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Contact Us</h2>
+        <p>Reach out for project enquiries, e-commerce partnerships, or training schedules</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Information & Map -->
+        <div class="contact-info">
+          <div class="info-box">
+            <h3>Headquarters Address</h3>
+            <p data-bind="contactAddress">B5 - B7, Block B, Jalan TKS 1, Taman Kajang Sentral, 43000 Kajang, Selangor</p>
+
+            <h3>Telephone</h3>
+            <p data-bind="contactPhone">03-8737 8770 | 03-8737 9292 </p>
+
+            <h3>Email</h3>
+            <p data-bind="contactEmail">enrolment@neivce.edu.my</p>
+
+            <h3>Business Hours</h3>
+            <p data-bind="hoursWeekday">Monday to Friday, 8:30 AM - 5:00 PM</p>
+            <p data-bind="hoursSaturday">Saturday, 8:30am-5pm</p>
+          </div>
+
+          <div class="map-container">
+            <iframe
+              id="mapFrame"
+              title="NEIVCE Trading PLT Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3787.286449139512!2d101.78974727472938!3d2.977289496998803!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cdcb8b8d2adf13%3A0xc20c0ed01b1bf4a5!2sNew%20Era%20Institute%20of%20Vocational%20%26%20Continuing%20Education!5e1!3m2!1sen!2smy!4v1795870770679!5m2!1sen!2smy"
+              width="80%"
+              height="260"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Enquiry Form -->
+        <div class="contact-form-wrapper">
+          <h3>Send Us an Enquiry</h3>
+          <form id="enquiryForm" class="styled-form">
+            <div class="form-group">
+              <label for="senderName">Full Name *</label>
+              <input type="text" id="senderName" required placeholder="" />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Email Address *</label>
+              <input type="email" id="senderEmail" required placeholder="" />
+            </div>
+            <div class="form-group">
+              <label for="serviceTopic">Service of Interest</label>
+              <select id="serviceTopic">
+                <option value="E-Commerce">E-Commerce</option>
+                <option value="Computer Programming Services">Computer Programming Services</option>
+                <option value="Computer Training">Computer Training</option>
+                <option value="General Enquiry">General Enquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message *</label>
+              <textarea id="senderMessage" rows="4" required placeholder="Tell us about your project or training requirements..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Submit Enquiry</button>
+            <p id="enquiryFeedback" class="feedback-msg"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 NEIVCE Trading PLT. All Rights Reserved.</p>
+      <p class="footer-sub">
+        <span data-bind="contactAddress">B5 - B7, Block B, Jalan TKS 1, Taman Kajang Sentral, 43000 Kajang, Selangor DE, Malaysia.</span> |
+        Tel: <span data-bind="contactPhone">03-8737 8770</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="JavaScript/public.js"></script>
+</body>
+</html>

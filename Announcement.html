@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homepage Announcement</title>
+  <link rel="stylesheet" href="styles/admin.css">
+</head>
+<body class="admin-bg">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="describe">
+      <h1>NEIVCE <span>Trading PLT</span></h1>
+      <small>Admin Control Center</small>
+    </div>
+
+    <nav class="sidebar_lists">
+      <a href="Dashboard.html">Dashboard Overview</a>
+      <a class="active" href="Announcement.html">Homepage Announcement</a>
+      <a href="Company_intro.html">Company Introduction</a>
+      <a href="services.html">Services Management</a>
+      <a href="contact.html">Contact & Map Settings</a>
+    </nav>
+
+    <div class="user-box">
+      <div class="user-row">
+        
+        <div class="avatar"><img src="images/neivce%20logo.png" alt="neivce admin" onerror="this.onerror=null;this.src='assets/admin-avatar.png'"></div>
+        <div>
+          <strong data-user-name></strong>
+          <small data-user-role></small>
+        </div>
+      </div>
+      <button class="btn-out" id="signOut">Sign Out</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb">Homepage Announcement</div>
+      <div class="top-right">
+        <span class="pill live"><i></i> Vercel Status: Live & Synced</span>
+        <a class="btn small" href="index.html" target="_blank" rel="noopener">View Public Website ↗</a>
+        <div class="notif-wrap">
+          <span class="bell" id="bellBtn" title="Notifications">🔔</span>
+          <div class="notif-panel" id="notifPanel" hidden>
+            <div class="notif-head">Notifications <button id="notifClear">Clear all</button></div>
+            <ul id="notifList"></ul>
+          </div>
+        </div>
+        
+        <div class="avatar sm"><img src="images/neivce%20logo.png" alt="Neivce Admin" onerror="this.onerror=null;this.src='assets/admin-avatar.png'"></div>
+      </div>
+    </header>
+
+    <section class="content">
+      <!-- Announcement banner -->
+      <section class="panel">
+        <h2>Homepage Announcement Banner</h2>
+        <div class="banner-row">
+          <label class="switch-wrap">
+            <input type="checkbox" id="bannerOn" checked>
+            <span class="switch"><em>ON</em></span>
+            Display Announcement Banner
+          </label>
+          <label class="field">Badge Type
+            <select id="badgeType">
+              <option value="Notice">Notice</option>
+              <option>New intake</option>
+              <option>Promotion</option>
+            </select>
+          </label>
+          <label class="field">Announcement Text
+            <input id="annText" type="text" placeholder="Announcement Text">
+          </label>
+          <label class="field">CTA Button Link
+            <input id="ctaLink" type="text" placeholder="#contact">
+          </label>
+        </div>
+      </section>
+
+      <!-- Hero -->
+      <section class="panel">
+        <h2>Hero Section Content</h2>
+        <p class="sub">Update the hero heading and sub-text shown on the homepage.</p>
+        <div class="hero-row">
+          <label class="field">Hero Heading <input id="heroTitle" type="text"></label>
+          <label class="field">Hero Sub-text <input id="heroSub" type="text"></label>
+        </div>
+      </section>
+
+      <!-- Service highlights -->
+      <section class="panel">
+        <div class="hl-head">
+          <div>
+            <h2>Service Highlights Management</h2>
+            <p class="sub nomargin">Manage homepage service highlight cards</p>
+          </div>
+          <button class="btn-blue" id="addHl">＋ Add New Service Highlight</button>
+        </div>
+
+        <div id="hlList"></div>
+      </section>
+    </section>
+
+    <footer class="savebar">
+      <span id="saveMsg"></span>
+      <button class="btn-blue" id="publish">Save &amp; Publish Changes</button>
+    </footer>
+
+    <footer class="admin-footer">© 2026 NEIVCE Trading PLT. All Rights Reserved.</footer>
+  </main>
+
+  <script src="JavaScript/admin-core.js"></script>
+  <script src="JavaScript/announcement.js"></script>
+</body>
+</html>

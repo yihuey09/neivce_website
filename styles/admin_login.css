@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.login-bgcolour {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #e5e7eb;
+  background: linear-gradient(90deg, #1c2536, #2a3447);
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 370px;
+  padding: 36px 30px 32px;
+  background: #0f1729;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: 24px;
+  box-shadow: 0 0 40px rgba(14, 165, 233, 0.25);
+}
+
+.header {
+  text-align: center;
+  font-size: 24px;
+  color: #38bdf8;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #9ca3af;
+  margin: 8px 0 26px;
+}
+
+.form-grp { margin-bottom: 20px; }
+
+label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+input {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  font-size: 14px;
+  color: #f3f4f6;
+  background: #1c2536;
+  border: 1px solid #2a3447;
+  border-radius: 12px;
+  outline: none;
+}
+input::placeholder { color: #6b7280; }
+input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+/* 输入错误状态：红色边框 */
+input.invalid {
+  border-color: #f87171;
+  box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.18);
+}
+
+/* Show / Hide 按钮放在密码栏里面 */
+.passw-wrap { position: relative; }
+.passw-wrap input { padding-right: 70px; }
+
+.toggle-btn {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  padding: 6px 10px;
+  font-size: 12px;
+  color: #38bdf8;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* 错误提示：红色 */
+.error {
+  display: none;
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.1);
+  border: 1px solid rgba(248, 113, 113, 0.35);
+  border-radius: 10px;
+  text-align: center;
+}
+.error.show { display: block; }
+
+.btn {
+  width: 100%;
+  height: 42px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(90deg, #0284c7, #06b6d4);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 0 18px rgba(6, 182, 212, 0.35);
+}
+.btn:hover { opacity: 0.92; }
+
+.back-link {
+  display: block;
+  margin-top: 20px;
+  text-align: center;
+  font-size: 13px;
+  color: #9ca3af;
+  text-decoration: none;
+}
+.back-link:hover { color: #e5e7eb; }
+
+.login-hint {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #2a3447;
+  font-size: 12px;
+  color: #6b7280;
+  text-align: center;
+  line-height: 1.8;
+}
+.login-hint code {
+  color: #38bdf8;
+  background: #1c2536;
+  padding: 1px 6px;
+  border-radius: 4px;
+}

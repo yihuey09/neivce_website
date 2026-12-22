@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services Management</title>
+  <link rel="stylesheet" href="styles/admin.css">
+</head>
+<body class="admin-bg">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="describe">
+      <h1>NEIVCE <span>Trading PLT</span></h1>
+      <small>Admin Control Center</small>
+    </div>
+
+    <nav class="sidebar_lists">
+      <a href="Dashboard.html">Dashboard Overview</a>
+      <a href="Announcement.html">Homepage Announcement</a>
+      <a href="Company_intro.html">Company Introduction</a>
+      <a class="active" href="services.html">Services Management</a>
+      <a href="contact.html">Contact & Map Settings</a>
+    </nav>
+
+    <div class="user-box">
+      <div class="user-row">
+        
+        <div class="avatar"><img src="images/neivce%20logo.png" alt="Neivce Admin" onerror="this.onerror=null;this.src='assets/admin-avatar.png'"></div>
+        <div>
+          <strong data-user-name></strong>
+          <small data-user-role></small>
+        </div>
+      </div>
+      <button class="btn-out" id="signOut">Sign Out</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb">Services Management</div>
+      <div class="top-right">
+        <span class="pill live"><i></i> Vercel Status: Live & Synced</span>
+        <a class="btn small" href="index.html" target="_blank" rel="noopener">View Public Website ↗</a>
+        <div class="notif-wrap">
+          <span class="bell" id="bellBtn" title="Notifications">🔔</span>
+          <div class="notif-panel" id="notifPanel" hidden>
+            <div class="notif-head">Notifications <button id="notifClear">Clear all</button></div>
+            <ul id="notifList"></ul>
+          </div>
+        </div>
+        <div class="avatar sm"><img src="images/neivce%20logo.png" alt="Neivce Admin" onerror="this.onerror=null;this.src='assets/admin-avatar.png'"></div>
+      </div>
+    </header>
+
+    <section class="content">
+      <section class="panel">
+        <div class="hl-head">
+          <div>
+            <h2>Core Services</h2>
+            <p class="sub nomargin">Manage the service cards shown on the public homepage. Click Edit to update icon, title and description.</p>
+          </div>
+          <button class="btn-blue" id="addSvc">＋ Add New Service</button>
+        </div>
+
+        <div id="svcList"></div>
+      </section>
+    </section>
+
+    <footer class="savebar">
+      <span id="saveMsg"></span>
+      <button class="btn-blue" id="publish">Save &amp; Publish Changes</button>
+    </footer>
+
+    <footer class="admin-footer">© 2026 NEIVCE Trading PLT. All Rights Reserved.</footer>
+  </main>
+
+  <script src="JavaScript/admin-core.js"></script>
+  <script src="JavaScript/services.js"></script>
+</body>
+</html>

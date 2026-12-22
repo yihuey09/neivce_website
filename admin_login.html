@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login | NEIVCE Trading PLT</title>
+  <link rel="stylesheet" href="styles/admin_login.css">
+</head>
+<body class="login-bgcolour">
+  <div class="login-card">
+    <h1 class="header">NEIVCE Trading PLT</h1>
+    <p class="subtitle">Admin Panel Login</p>
+
+    <form id="loginForm" novalidate>
+      <div class="form-grp">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Enter username" autocomplete="username">
+      </div>
+
+      <div class="form-grp">
+        <label for="password">Password</label>
+        <div class="passw-wrap">
+          <input type="password" id="password" placeholder="Enter password" autocomplete="current-password">
+          <button type="button" id="togglePassword" class="toggle-btn" aria-label="Show password" aria-pressed="false">Show</button>
+        </div>
+      </div>
+
+      <p class="error" id="errorMSG" role="alert"></p>
+
+      <button type="submit" class="btn">Access Dashboard</button>
+      <a href="index.html" class="back-link">Back to Public Website</a>
+    </form>
+
+  </div>
+
+  <script src="JavaScript/adminlogin.js"></script>
+</body>
+</html>
